@@ -4,9 +4,11 @@ import './App.css'
 import Navbar from './components/Navbar'
 
 
+
 //  Import Redux hooks and actions
 import { useSelector, useDispatch } from 'react-redux'
 import { increment } from './redux/counterSlice.jsx'
+import Footer from './components/Footer.jsx'
 
 function App() {
   const dispatch = useDispatch(); // used to send actions
@@ -41,7 +43,7 @@ function App() {
         Click on the Vite and React logos to learn more
       </p>
 
-      
+      <Footer />
     </>
   )
 }
